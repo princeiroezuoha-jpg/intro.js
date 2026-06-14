@@ -1,0 +1,11 @@
+// intro.js
+
+// Define personal details
+const name = "Iroezuoha Prince";
+const age = 29;
+const favoriteLanguage = "JavaScript";
+
+// Log the details to the console
+console.log(`Name: ${name}`);
+console.log(`Age: ${age}`);
+console.log(`Favourite Programming Language: ${favoriteLanguage}`);
